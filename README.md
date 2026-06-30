@@ -1,4 +1,4 @@
-# 📦 Streamlit App Starter Kit 
+# 📦 My First Streamlit App
 ```
 ⬆️ (Replace above with your app's name)
 ```
